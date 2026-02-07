@@ -1,0 +1,14 @@
+{
+  "demo_disclaimer": "DEMO ONLY. NOT A REAL CARBON PROJECT. NOT VERIFIED. NOT CERTIFIED.",
+  "site_id": "SITE-DEMO-01",
+  "site_name": "Demo Conversion and Storage Site",
+  "batch_id": "BC-2026-0001",
+  "country": "Demo Country",
+  "region": "Demo Region",
+  "boundary_description": "Single controlled operating parcel with feedstock intake area, pyrolysis skid pad, and dispatch loading zone.",
+  "centroid_coordinates": {
+    "lat": 35.1234,
+    "lon": -120.5678
+  },
+  "created_at": "2026-01-05T09:00:00Z"
+}

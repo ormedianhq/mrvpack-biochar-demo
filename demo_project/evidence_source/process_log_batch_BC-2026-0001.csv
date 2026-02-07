@@ -1,0 +1,6 @@
+batch_id,timestamp_utc,parameter,value,unit,comment
+BC-2026-0001,2026-01-13T07:00:00Z,run_start,1,flag,operator shift started
+BC-2026-0001,2026-01-13T08:00:00Z,reactor_temp,520,C,within target operating range
+BC-2026-0001,2026-01-13T10:00:00Z,reactor_temp,535,C,stable operation
+BC-2026-0001,2026-01-13T12:00:00Z,reactor_temp,530,C,stable operation
+BC-2026-0001,2026-01-13T14:30:00Z,run_end,1,flag,feedstock throughput complete

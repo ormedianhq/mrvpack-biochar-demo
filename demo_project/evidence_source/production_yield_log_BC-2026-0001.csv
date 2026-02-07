@@ -1,0 +1,2 @@
+batch_id,recorded_at_utc,feedstock_wet_kg,feedstock_moisture_fraction,feedstock_dry_kg,biochar_wet_kg,biochar_moisture_fraction,biochar_dry_kg,yield_dry_basis
+BC-2026-0001,2026-01-13T15:10:00Z,12500,0.20,10000,3043.48,0.08,2800,0.28

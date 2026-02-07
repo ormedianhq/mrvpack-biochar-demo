@@ -1,0 +1,11 @@
+batch_id,metric,value,unit,notes
+BC-2026-0001,feedstock_dry_mass,10000,kg,derived from 12500 kg wet at 0.20 moisture
+BC-2026-0001,biochar_dry_mass,2800,kg,from production yield log
+BC-2026-0001,yield_dry_basis,0.28,ratio,2800/10000
+BC-2026-0001,carbon_fraction_dry,0.75,ratio,from lab quality report
+BC-2026-0001,carbon_kg,2100,kg C,2800*0.75
+BC-2026-0001,gross_tco2e,7.70,tCO2e,2100*(44/12)/1000
+BC-2026-0001,stable_fraction_factor,0.90,ratio,demo assumption
+BC-2026-0001,durable_tco2e,6.93,tCO2e,7.70*0.90
+BC-2026-0001,emissions_deduction,0.50,tCO2e,demo assumption transport + energy
+BC-2026-0001,net_tco2e,6.43,tCO2e,6.93-0.50

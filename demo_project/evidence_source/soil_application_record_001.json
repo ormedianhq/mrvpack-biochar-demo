@@ -1,0 +1,18 @@
+{
+  "demo_disclaimer": "DEMO ONLY. Synthetic application record.",
+  "application_record_id": "SA-2026-001",
+  "batch_id": "BC-2026-0001",
+  "application_date": "2026-01-18",
+  "site_name": "Demo Agricultural Site",
+  "application_type": "soil",
+  "quantity_wet_kg": 3043.48,
+  "moisture_fraction": 0.08,
+  "quantity_dry_kg": 2800,
+  "method": "surface spreading followed by shallow incorporation",
+  "field_block": "Block-D1",
+  "coordinates": {
+    "lat": 35.2234,
+    "lon": -120.4678
+  },
+  "recorded_at": "2026-01-18T14:30:00Z"
+}

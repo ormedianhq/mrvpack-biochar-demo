@@ -1,0 +1,7 @@
+pathway_module:
+  name: biochar
+  version: "0.1"
+tolerances:
+  mass_balance_pct: 0.10
+  yield_min: 0.01
+  yield_max: 0.80

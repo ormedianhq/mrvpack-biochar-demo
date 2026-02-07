@@ -1,0 +1,2 @@
+ticket_id,timestamp_utc,batch_id,material,gross_kg,tare_kg,net_wet_kg,moisture_fraction,derived_dry_kg,operator
+WB-IN-001,2026-01-12T08:32:00Z,BC-2026-0001,clean wood chips,18500,6000,12500,0.20,10000,Demo Intake Operator

@@ -1,0 +1,150 @@
+{
+  "pack_id": "faac9724-f3eb-429e-9437-eaeefa1cc363",
+  "pack_version": "0.1.0",
+  "created_at": "2026-01-31T12:00:00Z",
+  "demo_disclaimer": "DEMO ONLY. NOT A REAL CARBON PROJECT. NOT VERIFIED. NOT CERTIFIED.",
+  "pathway_module": {
+    "name": "biochar",
+    "version": "0.1"
+  },
+  "batch": {
+    "batch_id": "BC-2026-0001",
+    "feedstock": "clean wood chips",
+    "application_type": "soil",
+    "feedstock_dry_mass_kg": 10000,
+    "biochar_dry_mass_kg": 2800
+  },
+  "claims": {
+    "net_removal": {
+      "value": 6.43,
+      "unit": "tCO2e"
+    },
+    "durability": {
+      "value": 100,
+      "unit": "years"
+    },
+    "method_reference": "DEMO biochar quantification (not a registry methodology)",
+    "uncertainty": "±10% (demo)"
+  },
+  "evidence_index_source": "ledgers/Evidence_Index.csv",
+  "chain_of_custody_source": "ledgers/Chain_of_Custody_Ledger.csv",
+  "mapping": {
+    "A": {
+      "label": "Identity & boundaries",
+      "evidence_types": [
+        "identity.project",
+        "identity.site",
+        "identity.equipment",
+        "identity.batch_definition"
+      ],
+      "filenames": [
+        "project_identity.md",
+        "site_record.json",
+        "equipment_identity.json",
+        "batch_definition.md"
+      ]
+    },
+    "B": {
+      "label": "Feedstock eligibility & sourcing",
+      "evidence_types": [
+        "sourcing.invoice",
+        "sourcing.weighbridge_in",
+        "sourcing.legality_note"
+      ],
+      "filenames": [
+        "feedstock_invoice_001.txt",
+        "weighbridge_in_001.csv",
+        "legality_sustainability_note.md"
+      ]
+    },
+    "C": {
+      "label": "Production process monitoring",
+      "evidence_types": [
+        "production.process_log",
+        "production.yield_log",
+        "production.energy_log",
+        "production.emissions_controls_note"
+      ],
+      "filenames": [
+        "process_log_batch_BC-2026-0001.csv",
+        "production_yield_log_BC-2026-0001.csv",
+        "energy_input_log_BC-2026-0001.csv",
+        "emissions_controls_note.md"
+      ]
+    },
+    "D": {
+      "label": "Biochar quality & durability proxy",
+      "evidence_types": [
+        "quality.lab_report",
+        "quality.sampling_protocol",
+        "quality.sample_chain_custody"
+      ],
+      "filenames": [
+        "lab_report_quality_BC-2026-0001.json",
+        "sampling_protocol.md",
+        "sample_chain_of_custody.csv"
+      ]
+    },
+    "E": {
+      "label": "Contaminants and safety",
+      "evidence_types": [
+        "safety.lab_contaminants",
+        "safety.handling_note"
+      ],
+      "filenames": [
+        "lab_report_contaminants_BC-2026-0001.json",
+        "handling_safety_notes.md"
+      ]
+    },
+    "F": {
+      "label": "Quantification of removals",
+      "evidence_types": [
+        "quantification.model",
+        "quantification.summary_table",
+        "quantification.uncertainty_statement"
+      ],
+      "filenames": [
+        "quantification.json",
+        "quantification_summary_table.csv",
+        "uncertainty_statement.md"
+      ]
+    },
+    "G": {
+      "label": "Chain-of-custody to storage/use",
+      "evidence_types": [
+        "custody.transport_invoice",
+        "custody.weighbridge_out",
+        "custody.proof_delivery",
+        "custody.soil_application_record",
+        "custody.geo_evidence"
+      ],
+      "filenames": [
+        "transport_invoice_001.txt",
+        "weighbridge_out_001.csv",
+        "proof_of_delivery_001.txt",
+        "soil_application_record_001.json",
+        "geo_evidence.md"
+      ]
+    },
+    "H": {
+      "label": "Monitoring plan and retention",
+      "evidence_types": [
+        "monitoring.plan_inputs",
+        "monitoring.data_retention_plan"
+      ],
+      "filenames": [
+        "monitoring_plan_inputs.md",
+        "data_retention_plan.md"
+      ]
+    },
+    "I": {
+      "label": "Integrity checks",
+      "evidence_types": [
+        "integrity.checks"
+      ],
+      "filenames": [
+        "integrity_checks.md"
+      ]
+    }
+  }
+}

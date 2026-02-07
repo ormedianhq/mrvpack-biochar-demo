@@ -1,0 +1,12 @@
+DEMO TRANSPORT INVOICE (SYNTHETIC)
+Invoice No: INV-TR-001
+Invoice Date: 2026-01-16
+Carrier: Demo Carrier Service
+From: Demo Conversion and Storage Site
+To: Demo Agricultural Site
+Batch ID: BC-2026-0001
+Material: Biochar
+Quantity Transported (wet basis): 3,043.48 kg
+Service Date: 2026-01-16
+Freight Charge: Demo Value
+Note: Synthetic invoice for MRV evidence testing.

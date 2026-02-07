@@ -1,0 +1,16 @@
+DEMO END USER ATTESTATION (SYNTHETIC)
+
+I attest that batch `BC-2026-0001` biochar was applied on `2026-01-18` at Demo Agricultural Site (Block-D1, approx. 35.2234, -120.4678).
+
+Quantity applied:
+- 3,043.48 kg wet
+- 2,800 kg dry
+
+Application method:
+- surface spreading followed by shallow incorporation
+
+This attestation is provided for demonstration purposes only.
+
+Signed:
+/s/ Demo Farm Manager
+Date: 2026-01-18

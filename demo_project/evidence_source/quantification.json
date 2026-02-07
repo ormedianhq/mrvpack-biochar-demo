@@ -1,0 +1,33 @@
+{
+  "demo_disclaimer": "DEMO ONLY. NOT A REGISTRY METHODOLOGY.",
+  "batch_id": "BC-2026-0001",
+  "application_type": "soil",
+  "inputs": {
+    "feedstock_dry_mass_kg": 10000,
+    "biochar_dry_mass_kg": 2800,
+    "yield_dry_basis": 0.28,
+    "carbon_fraction_dry": 0.75,
+    "h_c_org": 0.35,
+    "biochar_moisture_fraction": 0.08,
+    "ash_fraction": 0.12,
+    "stable_fraction_factor": 0.90,
+    "emissions_tco2e": 0.50,
+    "durability_years": 100
+  },
+  "formulas": {
+    "carbon_kg": "biochar_dry_mass_kg * carbon_fraction_dry",
+    "gross_tco2e": "carbon_kg * (44/12) / 1000",
+    "durable_tco2e": "gross_tco2e * stable_fraction_factor",
+    "net_tco2e": "durable_tco2e - emissions_tco2e"
+  },
+  "outputs": {
+    "carbon_kg": 2100,
+    "gross_tco2e": 7.70,
+    "durable_tco2e": 6.93,
+    "net_tco2e": 6.43
+  },
+  "rounding": {
+    "tco2e_decimals": 2
+  },
+  "generated_at": "2026-01-20T16:00:00Z"
+}

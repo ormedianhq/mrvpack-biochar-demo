@@ -1,0 +1,16 @@
+{
+  "demo_disclaimer": "DEMO ONLY. Synthetic laboratory quality report.",
+  "report_id": "LAB-Q-2026-001",
+  "batch_id": "BC-2026-0001",
+  "sample_id": "SAMP-BC-2026-0001-A",
+  "sample_received_utc": "2026-01-14T09:10:00Z",
+  "analysis_completed_utc": "2026-01-15T11:30:00Z",
+  "results": {
+    "carbon_fraction_dry": 0.75,
+    "h_c_org": 0.35,
+    "moisture_fraction": 0.08,
+    "ash_fraction": 0.12
+  },
+  "methods_summary": "Internal synthetic methods for demo testing of data pipelines.",
+  "laboratory_name": "Demo Analytical Services"
+}

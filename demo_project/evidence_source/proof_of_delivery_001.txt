@@ -1,0 +1,10 @@
+DEMO PROOF OF DELIVERY (SYNTHETIC)
+Document No: POD-001
+Delivery Date: 2026-01-16
+Carrier: Demo Carrier Service
+Receiver: Demo Agricultural Site
+Batch ID: BC-2026-0001
+Material: Biochar
+Delivered Quantity (wet basis): 3,043.48 kg
+Condition on Arrival: Acceptable
+Receiver Confirmation: Received in full for planned soil incorporation.

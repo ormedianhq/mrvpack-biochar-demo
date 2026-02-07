@@ -1,0 +1,12 @@
+DEMO CARRIER ATTESTATION (SYNTHETIC)
+
+I attest that the shipment associated with batch `BC-2026-0001` was transported on `2026-01-16` from Demo Conversion and Storage Site to Demo Agricultural Site.
+
+Shipment reference: INV-TR-001 / WB-OUT-001 / POD-001
+Condition: sealed bulk load, no reported loss during transit.
+
+This attestation is provided for demonstration purposes only.
+
+Signed:
+/s/ Demo Carrier Representative
+Date: 2026-01-16

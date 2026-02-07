@@ -1,0 +1,2 @@
+batch_id,meter_id,period_start_utc,period_end_utc,energy_kwh,energy_source,notes
+BC-2026-0001,METER-ELEC-01,2026-01-13T07:00:00Z,2026-01-13T15:00:00Z,1200,grid electricity,synthetic demo metering value

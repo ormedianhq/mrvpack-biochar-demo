@@ -1,0 +1,24 @@
+{
+  "demo_disclaimer": "DEMO ONLY. Synthetic equipment identity for testing.",
+  "equipment_id": "PYR-DEMO-01",
+  "batch_id": "BC-2026-0001",
+  "technology": "Continuous pyrolysis",
+  "manufacturer_label": "Generic Demonstration Build",
+  "nameplate_capacity_kg_feedstock_per_hour": 1500,
+  "afterburner_present": true,
+  "measurement_devices": [
+    {
+      "device_id": "SCALE-IN-01",
+      "type": "platform scale",
+      "calibration_status": "valid",
+      "calibration_date": "2026-01-02"
+    },
+    {
+      "device_id": "METER-ELEC-01",
+      "type": "electrical meter",
+      "calibration_status": "valid",
+      "calibration_date": "2026-01-03"
+    }
+  ],
+  "recorded_at": "2026-01-05T10:15:00Z"
+}

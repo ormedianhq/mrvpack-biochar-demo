@@ -1,0 +1,15 @@
+{
+  "demo_disclaimer": "DEMO ONLY. Synthetic contaminants panel.",
+  "report_id": "LAB-C-2026-001",
+  "batch_id": "BC-2026-0001",
+  "sample_id": "SAMP-BC-2026-0001-A",
+  "analysis_completed_utc": "2026-01-15T12:15:00Z",
+  "results_mg_per_kg_dry": {
+    "arsenic": 1.2,
+    "cadmium": 0.3,
+    "lead": 4.5,
+    "mercury": 0.05
+  },
+  "screening_interpretation": "All listed values are within demo acceptance thresholds defined internally for this synthetic dataset.",
+  "laboratory_name": "Demo Analytical Services"
+}
